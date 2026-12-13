@@ -2,7 +2,7 @@
 
 The modern reimagining of the iconic **Iniquity** Bulletin Board Software — a classic BBS experience on a pure **Node.js** and **TypeScript** stack.
 
-![Iniquity 3](https://github.com/iniquitybbs/iniquity/raw/master/packages/core/src/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
+![Iniquity 3](https://github.com/iniquitybbs/iniquity/raw/master/assets/5m-iniquity3a.png?raw=true "Iniquity 3")
 
 [![CI](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/ci.yml)
 [![Release](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml/badge.svg?branch=master)](https://github.com/iniquitybbs/iniquity/actions/workflows/release.yml)
